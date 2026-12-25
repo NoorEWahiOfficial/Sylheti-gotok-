@@ -1,0 +1,6 @@
+{
+  "name": "SYLHETI GOTOK",
+  "description": "বাংলা ও ইংরেজিতে বিশ্বস্ত ও গোপনীয় ডিজিটাল ঘটকালি ও বৈবাহিক ব্যবস্থাপনা প্ল্যাটফর্ম — সিলেটের ঐতিহ্য ও আধুনিক প্রযুক্তির সমন্বয়ে।",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

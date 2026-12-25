@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#B9243E"/>
+      <stop offset="65%" stop-color="#9E1B32"/>
+      <stop offset="100%" stop-color="#6B1122"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E29C"/>
+      <stop offset="50%" stop-color="#E4C16D"/>
+      <stop offset="100%" stop-color="#C4932E"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="10" opacity="0.88"/>
+  <circle cx="256" cy="256" r="176" fill="none" stroke="url(#gold)" stroke-width="3" stroke-dasharray="10 10" opacity="0.55"/>
+  <!-- Interlocked Wedding Rings -->
+  <circle cx="212" cy="252" r="78" fill="none" stroke="url(#gold)" stroke-width="20"/>
+  <circle cx="300" cy="252" r="78" fill="none" stroke="url(#gold)" stroke-width="20"/>
+  <!-- Diamond crest above rings -->
+  <path d="M256 126 L278 158 L256 178 L234 158 Z" fill="url(#gold)"/>
+  <!-- Bottom ornamental star/flourish -->
+  <path d="M180 374 Q256 350 332 374" fill="none" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="256" cy="396" r="8" fill="url(#gold)"/>
+</svg>

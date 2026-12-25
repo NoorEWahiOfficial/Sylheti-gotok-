@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Noto Sans Bengali", "Hind Siliguri", "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Premium Red, White, Golden & Soft Light Palette */
+  --color-crimson-royal: #9E1B32;
+  --color-crimson-deep: #7C1427;
+  --color-crimson-bright: #B9243E;
+  --color-crimson-soft: #F9EFF1;
+
+  /* Keep alias tokens mapped gracefully to harmonious red/gold accents */
+  --color-emerald-royal: #9E1B32;
+  --color-emerald-deep: #7C1427;
+  --color-emerald-mid: #B9243E;
+  --color-ruby-royal: #9E1B32;
+  --color-ruby-deep: #7C1427;
+
+  --color-gold-antique: #C4932E;
+  --color-gold-rich: #A97B1E;
+  --color-gold-soft: #E4C16D;
+  --color-gold-wash: #FBF6E9;
+
+  --color-ivory-canvas: #FDFBF8;
+  --color-ivory-panel: #F8F2EE;
+  --color-ink-dark: #1F1517;
+  --color-ink-muted: #5C4B4F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory-canvas);
+    color: var(--color-ink-dark);
+    font-size: 16px;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Crisp Bangla rendering & conjunct clarity */
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+    line-height: 1.32;
+    font-feature-settings: "kern" 1, "liga" 1;
+  }
+
+  p, label, li, td, th, input, select, textarea, button {
+    line-height: 1.6;
+  }
+
+  button, a, input, select, textarea {
+    outline-color: #C4932E;
+  }
+
+  input, select, textarea {
+    color: #1F1517;
+    background-color: #FFFFFF;
+  }
+}
+
+/* Soft ivory/rose light canvas with delicate golden geometric lattice */
+.bg-wedding-ivory,
+.bg-islamic-ivory {
+  background-color: #FDFBF8;
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(158, 27, 50, 0.045) 0%, transparent 45%),
+    radial-gradient(circle at 100% 0%, rgba(196, 147, 46, 0.06) 0%, transparent 45%),
+    radial-gradient(circle at 50% 100%, rgba(158, 27, 50, 0.035) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C4932E' stroke-opacity='0.11' stroke-width='0.85'%3E%3Cpath d='M36 4 L45 27 L68 36 L45 45 L36 68 L27 45 L4 36 L27 27 Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Premium royal crimson patterned surface */
+.bg-islamic-crimson,
+.bg-islamic-emerald {
+  background-color: #9E1B32;
+  background-image:
+    radial-gradient(circle at 85% 18%, rgba(228, 193, 109, 0.20) 0%, transparent 55%),
+    radial-gradient(circle at 12% 88%, rgba(124, 20, 39, 0.55) 0%, transparent 55%),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E4C16D' stroke-opacity='0.14' stroke-width='0.8'%3E%3Cpath d='M36 4 L45 27 L68 36 L45 45 L36 68 L27 45 L4 36 L27 27 Z'/%3E%3Ccircle cx='36' cy='36' r='9'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Wedding invitation golden hairline frame */
+.frame-wedding {
+  position: relative;
+  border: 1px solid rgba(196, 147, 46, 0.42);
+  box-shadow: 0 12px 32px -18px rgba(124, 20, 39, 0.18);
+}
+
+.frame-wedding::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(158, 27, 50, 0.12);
+  pointer-events: none;
+  border-radius: inherit;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes gentleFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-gentle-fade {
+  animation: gentleFade 0.28s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F2EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4932E;
+  border-radius: 999px;
+}
